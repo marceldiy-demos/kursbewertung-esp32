@@ -1,0 +1,15 @@
+{
+  "titel": "Wie war der Kurs?",
+  "einleitung": "Deine Bewertung ist anonym und dauert etwa 2 Minuten. Nur der Gesamteindruck ist Pflicht – alles andere hilft mir aber sehr!",
+  "fragen": [
+    {"id": "gesamt",     "typ": "sterne", "pflicht": true, "kurz": "Gesamt",  "text": "Wie ist dein Gesamteindruck vom Kurs?"},
+    {"id": "inhalte",    "typ": "sterne", "kurz": "Inhalte", "text": "Waren die Inhalte verständlich?"},
+    {"id": "praxis",     "typ": "sterne", "kurz": "Praxis",  "text": "Wie groß ist der Praxisnutzen für dich?"},
+    {"id": "leitung",    "typ": "sterne", "kurz": "Leitung", "text": "Wie fandest du die Kursleitung?"},
+    {"id": "empfehlung", "typ": "sterne", "kurz": "Empfehl", "text": "Würdest du den Kurs weiterempfehlen?"},
+    {"id": "tempo",      "typ": "auswahl", "kurz": "Tempo",  "text": "Wie war das Tempo?", "optionen": ["zu langsam", "passend", "zu schnell"]},
+    {"id": "gut",        "typ": "text", "max": 500, "kurz": "Gut",     "text": "Was war gut?"},
+    {"id": "besser",     "typ": "text", "max": 500, "kurz": "Besser",  "text": "Was sollte besser werden?"},
+    {"id": "themen",     "typ": "text", "max": 500, "kurz": "Themen",  "text": "Themenwünsche für einen Folgekurs?"}
+  ]
+}

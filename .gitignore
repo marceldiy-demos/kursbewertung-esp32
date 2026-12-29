@@ -1,0 +1,12 @@
+# Eigene Einstellungen (PIN, WLAN) – Vorlage ist src/konfig.beispiel.h
+src/konfig.h
+
+# Erzeugt von werkzeug/erzeugen.py
+src/generiert.h
+output/
+
+# PlatformIO
+.pio/
+.vscode/
+
+__pycache__/
